@@ -13,7 +13,7 @@ Intended audience is people who:
 * Requirements
 * Download
 * Tomcat sentenv.sh
-* Deploying TSS
+* Deploying TDS
 * TDS content directory (mention)
 * Tomcat manager(?)
 * TDM installation
@@ -26,8 +26,9 @@ Intended audience is people who:
 #### TDS structure
 * TDS structure & how it interacts with the servlet container
 * TDS content directory tour
-* catalogs
-* places to store your data 
+* Introduce the concept of catalogs
+* Places to store your datasets
+ 
 
 #### 
 

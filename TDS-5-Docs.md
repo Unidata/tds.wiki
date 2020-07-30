@@ -1,6 +1,6 @@
 # Structure of TDS Docs
 
-* Administrator Guide
+* [Administrator Guide](https://github.com/Unidata/tds/wiki/Administrator-Guide)
 
 
 ## User Guide

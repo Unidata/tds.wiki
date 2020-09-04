@@ -21,7 +21,6 @@
 ### II. TDS Overview & Structure
 * TDS structure & how it interacts with the servlet container
 * TDS content directory tour
-* Introduce the concept of catalogs
 * Recommended places to store your datasets
 
 ### III. Configuration
@@ -37,6 +36,7 @@
     * Virtual datasets
     * NcML aggregation
   * Feature Collections
+  * Collection Specification String
 * Adding Metadata
   * Describing datasets
   * Exporting THREDDS datasets to digital libraries
@@ -45,6 +45,7 @@
   * Available Services
   * Adding Services
     * Multiple services via the Compound Service Element
+  * Dataset Source Plugin
 * Organizing Catalogs
   * Catalog references
 * TDS Configuration Catalog Files
@@ -57,10 +58,16 @@
   * CSS Stylesheets
   * Thymeleaf Templates
   * Jupyter Notebooks
+  * Viewers
 * Troubleshooting
   * Catalog validation
   * ToolsUI
+
 ### Monitoring & Debugging
+* Catalog validation
+* ToolsUI
+* Logs
+ 
 ### Reference
 * Catalog Specification
 * TDS Configuration File Reference (threddsConfig.xml)
@@ -74,5 +81,4 @@
 * TDS Reference
 * Link to NetCDF Subset Service Reference
 * Link to CDM/netCDF-Java docs
-* Dataset Source Plugin
 * Viewers
